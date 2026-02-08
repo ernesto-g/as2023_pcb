@@ -1,0 +1,5 @@
+(fp_lib_table
+  (lib (name Jack_5p)(type KiCad)(uri ${KIPRJMOD}/Jack_5p)(options "")(descr ""))
+  (lib (name MCU_RaspberryPi_and_Boards)(type KiCad)(uri "${KIPRJMOD}/RP-Pico Libraries/MCU_RaspberryPi_and_Boards.pretty")(options "")(descr ""))
+  (lib (name mousebite_254)(type KiCad)(uri ${KIPRJMOD}/Panelization.pretty/mousebite_254.pretty)(options "")(descr ""))
+)
